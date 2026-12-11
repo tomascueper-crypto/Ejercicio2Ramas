@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Valora tu taller</title>
+    <style>
+        body {
+            background-color: #e3f3e8;
+            font-family: Arial, sans-serif;
+            padding: 16px;
+        }
+
+        form {
+            max-width: 360px;
+            margin: 30px auto;
+            padding: 24px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        select,
+        fieldset {
+            margin: 8px 0 15px;
+            padding: 8px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        button {
+            padding: 10px 16px;
+            background-color: #22623f;
+            color: white;
+            border: 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Valora tu taller</h1>
+
+        <label for="taller">¿A qué taller asististe?</label>
+        <select id="taller" name="taller" required>
+            <option value="">Elige un taller</option>
+            <option value="diseno">Diseño gráfico</option>
+            <option value="web">HTML y CSS</option>
+            <option value="3d">Modelado 3D</option>
+        </select>
+
+        <fieldset>
+            <legend>¿Cómo fue la experiencia?</legend>
+            <label><input type="radio" name="valoracion" value="regular" required> Regular</label>
+            <label><input type="radio" name="valoracion" value="buena"> Buena</label>
+            <label><input type="radio" name="valoracion" value="excelente"> Excelente</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Qué te gustaría hacer después?</legend>
+            <label><input type="checkbox" name="intereses" value="carteles"> Diseñar carteles</label>
+            <label><input type="checkbox" name="intereses" value="web"> Crear una web</label>
+            <label><input type="checkbox" name="intereses" value="3d"> Modelar en 3D</label>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
